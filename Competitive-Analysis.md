@@ -1,5 +1,3 @@
-# Battlecards
-
 # CI
 
 ## Docbot
