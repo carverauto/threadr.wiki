@@ -1,5 +1,3 @@
-# CI
-
 ## Docbot
 
 ### Developers
